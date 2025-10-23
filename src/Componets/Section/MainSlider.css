@@ -1,0 +1,71 @@
+.main_slider {
+    width: 100%;
+    height: 80vh;
+    background-image: url("/slider_1.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    color: #000;
+    font-family: "Poppins", sans-serif;
+}
+
+
+.fill_height {
+    height: 100%;
+}
+
+.main_slider_content {
+    max-width: 600px;
+    margin-left: 50px;
+}
+
+
+.main_slider_content h6 {
+    font-size: 14px;
+    letter-spacing: 2px;
+    color: #777;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.main_slider_content h1 {
+    font-size: 60px;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 30px;
+    line-height: 1.2;
+}
+
+
+.red_button {
+    display: inline-block;
+    background-color: #ff3c3c;
+    padding: 12px 28px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.red_button a {
+    color: #fff;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.red_button:hover {
+    background-color: #e63636;
+}
+
+
+@media (max-width: 768px) {
+    .main_slider_content h1 {
+        font-size: 36px;
+    }
+
+    .main_slider_content {
+        margin-left: 20px;
+    }
+}

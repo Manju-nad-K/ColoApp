@@ -1,0 +1,135 @@
+.footer {
+    background-color: #fff;
+    color: #333;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+}
+
+
+.newsletter {
+    background-color: #f5f5f5;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.newsletter-text {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.newsletter-text h3 {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.newsletter-text p {
+    font-size: 15px;
+    color: #555;
+}
+
+.newsletter-form {
+    display: flex;
+    align-items: center;
+}
+
+.newsletter-form input {
+    padding: 12px 15px;
+    border: none;
+    outline: none;
+    width: 250px;
+    font-size: 15px;
+    background: #fff;
+}
+
+.newsletter-form button {
+    background-color: #ff3c20;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.newsletter-form button:hover {
+    background-color: #e12d14;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #eee;
+}
+
+.footer-links a {
+    margin: 0 15px;
+    font-size: 15px;
+    color: #333;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #ff3c20;
+}
+
+.footer-socials a {
+    color: #333;
+    font-size: 16px;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.footer-socials a:hover {
+    color: #ff3c20;
+}
+
+.footer-copy {
+    padding: 20px;
+    font-size: 14px;
+    color: #777;
+}
+
+.footer-copy .heart {
+    color: #ff3c20;
+}
+
+.footer-copy a {
+    color: #ff3c20;
+    text-decoration: none;
+}
+
+.footer-copy a:hover {
+    text-decoration: underline;
+}
+
+
+@media (max-width: 768px) {
+    .newsletter {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .newsletter-text {
+        text-align: center;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .newsletter-form input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
